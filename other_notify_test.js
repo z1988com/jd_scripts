@@ -8,7 +8,7 @@ const notify = $.isNode() ? require('./sendNotify') : '';
 const allMessage='测试的内容'
 $.msg($.name, '',  `${allMessage}`)
 
-await notify.sendNotify(`${$.name}`, `${allMessage}`)
+notify.sendNotify(`${$.name}`, `${allMessage}`)
 
 // prettier-ignore
 function Env(t, e) {
