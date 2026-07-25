@@ -8,6 +8,7 @@
 # 变量名称pg  单账号： secretId&secretKey&代理 （代理可选） 多账号：每行一个账号，换行分隔
 # 1. secretId ：账号唯一标识（必选） 2.  secretKey ：账号密钥（必选） 3.  代理 ：支持普通格式、带账号密码格式、竖线分隔格式（可选，省略则本地直连）
 # 新增变量pgxc：自定义线程数，默认1，最大100
+# https://sm.linzixuan.top/
 
 import requests
 import json

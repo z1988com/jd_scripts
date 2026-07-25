@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
+https://sm.linzixuan.top/
 移动云盘自动签到 v5.0.5
 
 包含以下功能:
@@ -563,10 +564,10 @@ class YP:
         self.refresh_authorization_token()
         if self.jwt():
             self.signin_status()
-            self.click()
+            #self.click()
             self.get_tasklist(url = 'sign_in_3', app_type = 'cloud_app')
-            self.log(f'\n📰 公众号任务')
-            self.wxsign()
+            #self.log(f'\n📰 公众号任务')
+            #self.wxsign()
             self.shake()
             self.surplus_num()
             self.log(f'\n🔥 热门任务')
