@@ -69,6 +69,7 @@ v1.0.5:
 From: YaoHuo8648
 Email: zheyizzf@188.com
 Update: 2026.03.31
+获取Token: https://api.5gyh.cf/dl.php
 """
 import os
 import sys
