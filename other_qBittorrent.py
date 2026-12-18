@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 cron: 0 0 */6 * * *
-new Env('qBittorrent 随机控制脚本');
+new Env('qBittorrent 随机控制脚本'); 
 """
 
 import os
