@@ -36,6 +36,11 @@ v5.0.3:
 赋值方式:
 格式：Authorization值#手机号
 
+浏览器登录 https://yun.139.com/ ,抓取cookie中的Authorization的值
+
+CK格式：Authorization#手机号 &
+
+
 ⚠️ 依赖安装:
 pip3 install requests pycryptodome
 
